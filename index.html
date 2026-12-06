@@ -1,0 +1,717 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IRSHAD SKYLINE | Premium Flight Reservation</title>
+
+    <meta name="description" content="Discover the world with IRSHAD SKYLINE. Explore destinations and book your next flight with a premium travel experience.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-plane"></i>
+                </span>
+
+                <span>
+                    IRSHAD <strong>SKYLINE</strong>
+                    <small>YOUR JOURNEY BEGINS HERE</small>
+                </span>
+            </a>
+
+            <nav class="navigation">
+
+                <a href="index.html" class="active">Home</a>
+
+                <a href="flights.html">Flights</a>
+
+                <a href="destinations.html">Destinations</a>
+
+                <a href="my-bookings.html">My Bookings</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+            <div class="nav-buttons">
+
+                <a href="login.html" class="login-btn">Login</a>
+
+                <a href="register.html" class="register-btn">
+                    Sign Up
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+
+            <span class="hero-tag">
+                <i class="fa-solid fa-earth-americas"></i>
+                DISCOVER THE WORLD WITH US
+            </span>
+
+            <h1>
+                EXPLORE THE WORLD.
+                <span>TRAVEL BEYOND LIMITS.</span>
+            </h1>
+
+            <p>
+                Experience luxury, comfort and unforgettable journeys
+                with IRSHAD SKYLINE. Your dream destination is just
+                one flight away.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="flights.html" class="primary-btn">
+                    Explore Flights
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="destinations.html" class="secondary-btn">
+                    Discover Destinations
+                </a>
+
+            </div>
+
+            <div class="hero-features">
+
+                <div>
+                    <i class="fa-solid fa-plane-departure"></i>
+                    <span>Premium Flights</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Safe Journey</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-headset"></i>
+                    <span>24/7 Support</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FLIGHT SEARCH ================= -->
+
+    <section class="search-section">
+
+        <div class="container">
+
+            <div class="search-heading">
+
+                <span>PLAN YOUR JOURNEY</span>
+
+                <h2>Find Your Perfect Flight</h2>
+
+                <p>
+                    Search, compare and book your next adventure.
+                </p>
+
+            </div>
+
+
+            <div class="search-box">
+
+                <form action="flights.html" method="GET">
+
+                    <div class="search-field">
+
+                        <label>
+                            <i class="fa-solid fa-plane-departure"></i>
+                            FROM
+                        </label>
+
+                        <input type="text"
+                               name="from"
+                               placeholder="Departure City"
+                               required>
+
+                    </div>
+
+
+                    <div class="search-field">
+
+                        <label>
+                            <i class="fa-solid fa-plane-arrival"></i>
+                            TO
+                        </label>
+
+                        <input type="text"
+                               name="to"
+                               placeholder="Destination City"
+                               required>
+
+                    </div>
+
+
+                    <div class="search-field">
+
+                        <label>
+                            <i class="fa-regular fa-calendar"></i>
+                            DEPARTURE
+                        </label>
+
+                        <input type="date"
+                               name="departure"
+                               required>
+
+                    </div>
+
+
+                    <div class="search-field">
+
+                        <label>
+                            <i class="fa-solid fa-users"></i>
+                            PASSENGERS
+                        </label>
+
+                        <select name="passengers">
+
+                            <option value="1">1 Passenger</option>
+                            <option value="2">2 Passengers</option>
+                            <option value="3">3 Passengers</option>
+                            <option value="4">4 Passengers</option>
+                            <option value="5">5 Passengers</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="search-field">
+
+                        <label>
+                            <i class="fa-solid fa-couch"></i>
+                            CLASS
+                        </label>
+
+                        <select name="class">
+
+                            <option value="economy">Economy</option>
+                            <option value="business">Business</option>
+                            <option value="first">First Class</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <button type="submit" class="search-btn">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        Search Flights
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DESTINATIONS ================= -->
+
+    <section class="destinations-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>EXPLORE THE WORLD</span>
+
+                <h2>Popular Destinations</h2>
+
+                <p>
+                    Discover breathtaking places and create memories
+                    that last forever.
+                </p>
+
+            </div>
+
+
+            <div class="destination-grid">
+
+                <a href="destinations.html" class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=900"
+                         alt="Dubai Skyline">
+
+                    <div class="destination-info">
+
+                        <span>UNITED ARAB EMIRATES</span>
+
+                        <h3>Dubai</h3>
+
+                        <p>Explore Luxury</p>
+
+                    </div>
+
+                </a>
+
+
+                <a href="destinations.html" class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900"
+                         alt="Paris Eiffel Tower">
+
+                    <div class="destination-info">
+
+                        <span>FRANCE</span>
+
+                        <h3>Paris</h3>
+
+                        <p>City of Romance</p>
+
+                    </div>
+
+                </a>
+
+
+                <a href="destinations.html" class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=900"
+                         alt="London">
+
+                    <div class="destination-info">
+
+                        <span>UNITED KINGDOM</span>
+
+                        <h3>London</h3>
+
+                        <p>Discover History</p>
+
+                    </div>
+
+                </a>
+
+
+                <a href="destinations.html" class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=900"
+                         alt="Maldives">
+
+                    <div class="destination-info">
+
+                        <span>MALDIVES</span>
+
+                        <h3>Maldives</h3>
+
+                        <p>Paradise Awaits</p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FEATURED FLIGHTS ================= -->
+
+    <section class="flights-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>YOUR NEXT ADVENTURE</span>
+
+                <h2>Featured Flights</h2>
+
+                <p>
+                    Explore selected flight routes for your next journey.
+                </p>
+
+            </div>
+
+
+            <div class="flight-grid">
+
+                <div class="flight-card">
+
+                    <div class="flight-card-top">
+
+                        <span>POPULAR ROUTE</span>
+
+                        <i class="fa-solid fa-plane"></i>
+
+                    </div>
+
+                    <h3>Hyderabad <i class="fa-solid fa-arrow-right"></i> Dubai</h3>
+
+                    <p>HYD - DXB</p>
+
+                    <div class="flight-card-bottom">
+
+                        <span>Starting From</span>
+
+                        <strong>₹12,500</strong>
+
+                    </div>
+
+                    <a href="flights.html" class="flight-link">
+                        Explore Flight
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="flight-card">
+
+                    <div class="flight-card-top">
+
+                        <span>INTERNATIONAL</span>
+
+                        <i class="fa-solid fa-plane"></i>
+
+                    </div>
+
+                    <h3>Delhi <i class="fa-solid fa-arrow-right"></i> London</h3>
+
+                    <p>DEL - LHR</p>
+
+                    <div class="flight-card-bottom">
+
+                        <span>Starting From</span>
+
+                        <strong>₹42,000</strong>
+
+                    </div>
+
+                    <a href="flights.html" class="flight-link">
+                        Explore Flight
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="flight-card">
+
+                    <div class="flight-card-top">
+
+                        <span>BEST DESTINATION</span>
+
+                        <i class="fa-solid fa-plane"></i>
+
+                    </div>
+
+                    <h3>Mumbai <i class="fa-solid fa-arrow-right"></i> Paris</h3>
+
+                    <p>BOM - CDG</p>
+
+                    <div class="flight-card-bottom">
+
+                        <span>Starting From</span>
+
+                        <strong>₹38,500</strong>
+
+                    </div>
+
+                    <a href="flights.html" class="flight-link">
+                        Explore Flight
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= WHY CHOOSE US ================= -->
+
+    <section class="why-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>THE SKYLINE EXPERIENCE</span>
+
+                <h2>Why Choose IRSHAD SKYLINE?</h2>
+
+                <p>
+                    We believe every journey should be comfortable,
+                    convenient and unforgettable.
+                </p>
+
+            </div>
+
+
+            <div class="features-grid">
+
+                <div class="feature-card">
+
+                    <i class="fa-solid fa-crown"></i>
+
+                    <h3>Premium Experience</h3>
+
+                    <p>
+                        Enjoy an elegant and comfortable travel
+                        booking experience.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    <h3>Easy Booking</h3>
+
+                    <p>
+                        Search and manage your flight bookings
+                        with ease.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <h3>Secure Reservations</h3>
+
+                    <p>
+                        Experience a convenient and secure
+                        reservation process.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    <h3>Customer Support</h3>
+
+                    <p>
+                        Get assistance whenever you need help
+                        with your journey.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PREMIUM BANNER ================= -->
+
+    <section class="premium-banner">
+
+        <div class="premium-overlay"></div>
+
+        <div class="container premium-content">
+
+            <span>TRAVEL IN STYLE</span>
+
+            <h2>
+                Every Journey Deserves
+                <br>
+                A Premium Experience.
+            </h2>
+
+            <p>
+                Let the world become your destination.
+                Experience the difference with IRSHAD SKYLINE.
+            </p>
+
+            <a href="flights.html" class="primary-btn">
+                Book Your Journey
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+
+            <div class="footer-about">
+
+                <a href="index.html" class="logo footer-logo">
+
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-plane"></i>
+                    </span>
+
+                    <span>
+                        IRSHAD <strong>SKYLINE</strong>
+                        <small>YOUR JOURNEY BEGINS HERE</small>
+                    </span>
+
+                </a>
+
+                <p>
+                    Connecting people, destinations and dreams.
+                    Discover the world with IRSHAD SKYLINE.
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="flights.html">Flights</a>
+
+                <a href="destinations.html">Destinations</a>
+
+                <a href="my-bookings.html">My Bookings</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Company</h3>
+
+                <a href="about.html">About Us</a>
+
+                <a href="contact.html">Contact Us</a>
+
+                <a href="login.html">Login</a>
+
+                <a href="register.html">Register</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact Information</h3>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    support@irshadskyline.com
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 93908 65858
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    India
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 IRSHAD SKYLINE.
+                All Rights Reserved.
+            </p>
+
+            <p>
+                Designed for a Premium Travel Experience.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

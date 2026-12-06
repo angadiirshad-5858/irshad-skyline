@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | IRSHAD SKYLINE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+    <!-- HEADER -->
+    <header class="main-header">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+
+                <span class="logo-icon">
+                    <i class="fas fa-plane"></i>
+                </span>
+
+                <span>
+                    IRSHAD <strong>SKYLINE</strong>
+                    <small>FLY BEYOND EXPECTATIONS</small>
+                </span>
+
+            </a>
+
+
+            <nav class="navbar">
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="flights.html">Flights</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="booking.html">Book Now</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+            </nav>
+
+
+            <div class="nav-actions">
+                <a href="register.html" class="login-btn">
+                    <i class="fas fa-user-plus"></i>
+                    Create Account
+                </a>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- LOGIN SECTION -->
+    <main class="auth-main">
+
+        <div class="auth-background-overlay"></div>
+
+        <div class="container auth-container">
+
+
+            <!-- LEFT CONTENT -->
+            <div class="auth-welcome-content">
+
+                <span class="hero-small-text">
+                    WELCOME BACK TO IRSHAD SKYLINE
+                </span>
+
+                <h1>
+                    Your Journey <br>
+                    Begins <span>Here.</span>
+                </h1>
+
+                <p>
+                    Sign in to access your bookings, manage your
+                    journeys and discover new destinations.
+                </p>
+
+
+                <div class="auth-benefits">
+
+                    <div>
+                        <i class="fas fa-check-circle"></i>
+                        Manage Your Bookings
+                    </div>
+
+                    <div>
+                        <i class="fas fa-check-circle"></i>
+                        Explore Exclusive Destinations
+                    </div>
+
+                    <div>
+                        <i class="fas fa-check-circle"></i>
+                        Enjoy A Seamless Travel Experience
+                    </div>
+
+                </div>
+
+
+                <div class="auth-travel-tagline">
+                    <i class="fas fa-plane-departure"></i>
+                    FLY BEYOND EXPECTATIONS
+                </div>
+
+            </div>
+
+
+            <!-- LOGIN CARD -->
+            <div class="auth-card">
+
+                <div class="auth-card-logo">
+
+                    <div class="auth-logo-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+
+                    <span>IRSHAD <strong>SKYLINE</strong></span>
+
+                </div>
+
+
+                <div class="auth-heading">
+
+                    <span class="section-subtitle">
+                        YOUR ACCOUNT
+                    </span>
+
+                    <h2>Welcome <span>Back</span></h2>
+
+                    <p>
+                        Please enter your details to sign in.
+                    </p>
+
+                </div>
+
+
+                <!-- LOGIN FORM -->
+                <form action="#" method="POST" class="auth-form">
+
+                    <div class="form-group">
+
+                        <label for="login-email">
+                            Email Address
+                        </label>
+
+                        <div class="input-icon">
+
+                            <i class="fas fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="login-email"
+                                name="email"
+                                placeholder="Enter your email address"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="login-password">
+                            Password
+                        </label>
+
+                        <div class="input-icon">
+
+                            <i class="fas fa-lock"></i>
+
+                            <input
+                                type="password"
+                                id="login-password"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="togglePassword"
+                                aria-label="Show password"
+                            >
+                                <i class="fas fa-eye"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="auth-options">
+
+                        <label class="remember-me">
+
+                            <input
+                                type="checkbox"
+                                name="remember"
+                            >
+
+                            <span>Remember Me</span>
+
+                        </label>
+
+
+                        <a href="#" class="forgot-password">
+                            Forgot Password?
+                        </a>
+
+                    </div>
+
+
+                    <button type="submit" class="primary-btn auth-submit-btn">
+
+                        Sign In
+
+                        <i class="fas fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+
+                <div class="auth-divider">
+                    <span>OR</span>
+                </div>
+
+
+                <div class="auth-register-link">
+
+                    <p>
+                        Don't have an account?
+                    </p>
+
+                    <a href="register.html">
+                        Create Your Account
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="auth-back-home">
+
+                    <a href="index.html">
+                        <i class="fas fa-arrow-left"></i>
+                        Back to Homepage
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="main-footer auth-footer">
+
+        <div class="container">
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 IRSHAD SKYLINE. All Rights Reserved.
+                </p>
+
+                <p>
+                    Designed with <i class="fas fa-heart"></i> for better journeys.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- PASSWORD VISIBILITY -->
+    <script>
+
+        const passwordInput = document.getElementById("login-password");
+
+        const togglePassword = document.getElementById("togglePassword");
+
+        togglePassword.addEventListener("click", function () {
+
+            const isPassword = passwordInput.type === "password";
+
+            passwordInput.type = isPassword ? "text" : "password";
+
+            this.innerHTML = isPassword
+                ? '<i class="fas fa-eye-slash"></i>'
+                : '<i class="fas fa-eye"></i>';
+
+            this.setAttribute(
+                "aria-label",
+                isPassword ? "Hide password" : "Show password"
+            );
+
+        });
+
+    </script>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,528 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Bookings | IRSHAD SKYLINE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">
+                    <i class="fas fa-plane"></i>
+                </span>
+
+                <span>
+                    IRSHAD <strong>SKYLINE</strong>
+                    <small>FLY BEYOND EXPECTATIONS</small>
+                </span>
+            </a>
+
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="flights.html">Flights</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="booking.html">Book Now</a></li>
+                    <li><a href="my-bookings.html" class="active">My Bookings</a></li>
+                    <li><a href="check-in.html">Check-in</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="login.html" class="login-btn">
+                    <i class="fas fa-user"></i> Login
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- PAGE HERO -->
+    <section class="page-hero bookings-hero">
+
+        <div class="page-hero-overlay"></div>
+
+        <div class="container page-hero-content">
+
+            <span class="hero-small-text">YOUR JOURNEY, YOUR CONTROL</span>
+
+            <h1>My <span>Bookings</span></h1>
+
+            <p>
+                Manage your journeys, view your flight details
+                and stay updated with every reservation.
+            </p>
+
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-angle-right"></i>
+                <span>My Bookings</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOKING SEARCH -->
+    <section class="booking-search-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-subtitle">BOOKING MANAGEMENT</span>
+                <h2>Find Your <span>Reservation</span></h2>
+                <p>Enter your booking details to find your reservation.</p>
+            </div>
+
+            <div class="booking-search-box">
+
+                <form action="#" method="GET" class="booking-search-form">
+
+                    <div class="form-group">
+                        <label for="booking-reference">
+                            Booking Reference / PNR
+                        </label>
+
+                        <div class="input-icon">
+                            <i class="fas fa-ticket-alt"></i>
+
+                            <input
+                                type="text"
+                                id="booking-reference"
+                                name="pnr"
+                                placeholder="Enter your PNR"
+                                required
+                            >
+                        </div>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="passenger-email">
+                            Passenger Email
+                        </label>
+
+                        <div class="input-icon">
+                            <i class="fas fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="passenger-email"
+                                name="email"
+                                placeholder="Enter your email address"
+                                required
+                            >
+                        </div>
+                    </div>
+
+
+                    <button type="submit" class="primary-btn">
+                        <i class="fas fa-search"></i>
+                        Find Booking
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MY BOOKINGS -->
+    <section class="my-bookings-section">
+
+        <div class="container">
+
+            <div class="bookings-header">
+
+                <div>
+                    <span class="section-subtitle">TRAVEL DASHBOARD</span>
+                    <h2>Your Recent <span>Trips</span></h2>
+                </div>
+
+                <a href="flights.html" class="outline-btn">
+                    <i class="fas fa-plus"></i>
+                    Book New Flight
+                </a>
+
+            </div>
+
+
+            <!-- BOOKING CARD 1 -->
+            <div class="booking-card">
+
+                <div class="booking-card-top">
+
+                    <div class="booking-airline">
+                        <div class="airline-icon">
+                            <i class="fas fa-plane"></i>
+                        </div>
+
+                        <div>
+                            <h3>Skyline Airways</h3>
+                            <p>Flight IS 204 · Economy Class</p>
+                        </div>
+                    </div>
+
+                    <span class="booking-status confirmed">
+                        <i class="fas fa-check-circle"></i>
+                        Confirmed
+                    </span>
+
+                </div>
+
+
+                <div class="booking-card-body">
+
+                    <div class="booking-route">
+
+                        <div class="route-location">
+                            <h2>HYD</h2>
+                            <p>Hyderabad</p>
+                            <span>10:30 AM</span>
+                        </div>
+
+                        <div class="route-duration">
+                            <span>3h 45m</span>
+                            <div class="route-line">
+                                <i class="fas fa-plane"></i>
+                            </div>
+                            <small>Non-stop</small>
+                        </div>
+
+                        <div class="route-location">
+                            <h2>DXB</h2>
+                            <p>Dubai</p>
+                            <span>01:45 PM</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="booking-details-grid">
+
+                        <div>
+                            <span>Booking Reference</span>
+                            <strong>ISL20485</strong>
+                        </div>
+
+                        <div>
+                            <span>Travel Date</span>
+                            <strong>20 December 2026</strong>
+                        </div>
+
+                        <div>
+                            <span>Passenger</span>
+                            <strong>1 Adult</strong>
+                        </div>
+
+                        <div>
+                            <span>Total Fare</span>
+                            <strong>₹12,500</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="booking-card-footer">
+
+                    <p>
+                        <i class="fas fa-info-circle"></i>
+                        Your reservation is confirmed.
+                    </p>
+
+                    <div class="booking-actions">
+                        <a href="flight-details.html" class="text-btn">
+                            View Details
+                        </a>
+
+                        <button type="button" class="download-btn">
+                            <i class="fas fa-download"></i>
+                            Download Ticket
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOKING CARD 2 -->
+            <div class="booking-card">
+
+                <div class="booking-card-top">
+
+                    <div class="booking-airline">
+                        <div class="airline-icon">
+                            <i class="fas fa-plane"></i>
+                        </div>
+
+                        <div>
+                            <h3>Skyline Airways</h3>
+                            <p>Flight IS 310 · Business Class</p>
+                        </div>
+                    </div>
+
+                    <span class="booking-status pending">
+                        <i class="fas fa-clock"></i>
+                        Pending
+                    </span>
+
+                </div>
+
+
+                <div class="booking-card-body">
+
+                    <div class="booking-route">
+
+                        <div class="route-location">
+                            <h2>DEL</h2>
+                            <p>New Delhi</p>
+                            <span>08:00 AM</span>
+                        </div>
+
+                        <div class="route-duration">
+                            <span>9h 10m</span>
+                            <div class="route-line">
+                                <i class="fas fa-plane"></i>
+                            </div>
+                            <small>Non-stop</small>
+                        </div>
+
+                        <div class="route-location">
+                            <h2>LHR</h2>
+                            <p>London</p>
+                            <span>12:40 PM</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="booking-details-grid">
+
+                        <div>
+                            <span>Booking Reference</span>
+                            <strong>ISL31092</strong>
+                        </div>
+
+                        <div>
+                            <span>Travel Date</span>
+                            <strong>15 January 2027</strong>
+                        </div>
+
+                        <div>
+                            <span>Passenger</span>
+                            <strong>1 Adult</strong>
+                        </div>
+
+                        <div>
+                            <span>Total Fare</span>
+                            <strong>₹42,000</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="booking-card-footer">
+
+                    <p>
+                        <i class="fas fa-exclamation-circle"></i>
+                        Your booking is awaiting confirmation.
+                    </p>
+
+                    <div class="booking-actions">
+                        <a href="flight-details.html" class="text-btn">
+                            View Details
+                        </a>
+
+                        <button type="button" class="download-btn">
+                            <i class="fas fa-download"></i>
+                            Download Ticket
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- EMPTY STATE -->
+            <div class="empty-bookings" style="display: none;">
+
+                <div class="empty-bookings-icon">
+                    <i class="fas fa-suitcase-rolling"></i>
+                </div>
+
+                <h3>No Bookings Found</h3>
+
+                <p>
+                    You haven't made any flight reservations yet.
+                    Start planning your next journey with us.
+                </p>
+
+                <a href="flights.html" class="primary-btn">
+                    Explore Flights
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRAVEL SUPPORT -->
+    <section class="booking-support-section">
+
+        <div class="container">
+
+            <div class="booking-support-box">
+
+                <div class="support-content">
+
+                    <span class="section-subtitle">WE ARE HERE FOR YOU</span>
+
+                    <h2>Need Help With Your <span>Booking?</span></h2>
+
+                    <p>
+                        Our support team is ready to assist you with
+                        reservations, cancellations and travel queries.
+                    </p>
+
+                    <a href="contact.html" class="primary-btn">
+                        Contact Support
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+                <div class="support-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">
+                        <i class="fas fa-plane"></i>
+                    </span>
+
+                    <span>
+                        IRSHAD <strong>SKYLINE</strong>
+                        <small>FLY BEYOND EXPECTATIONS</small>
+                    </span>
+                </a>
+
+                <p>
+                    Experience a new standard of air travel.
+                    Discover the world with comfort, elegance
+                    and confidence.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="flights.html">Flights</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="booking.html">Book Now</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Customer Services</h3>
+
+                <ul>
+                    <li><a href="my-bookings.html">My Bookings</a></li>
+                    <li><a href="check-in.html">Online Check-in</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Account</h3>
+
+                <ul>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="booking.html">Reservations</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            <div class="container">
+
+                <p>
+                    © 2026 IRSHAD SKYLINE. All Rights Reserved.
+                </p>
+
+                <p>
+                    Designed with <i class="fas fa-heart"></i> for better journeys.
+                </p>
+
+            </div>
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
